@@ -1,0 +1,8 @@
+com\mycompany\bookstore\BookStore.class
+com\mycompany\bookstore\User\UserInfo.class
+com\mycompany\bookstore\Books\Book.class
+com\mycompany\bookstore\Cart\ShoppingCart.class
+com\mycompany\bookstore\Cart\CartItems.class
+com\mycompany\bookstore\User\Payment.class
+com\mycompany\bookstore\Books\Shelf.class
+com\mycompany\bookstore\User\makeOrder.class
